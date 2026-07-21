@@ -1,0 +1,15 @@
+target/
+*.class
+
+# Agent-generated run artifacts (regenerated each run, not part of the starter template)
+src/test/java/com/qaagent/generated/
+agent-memory/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
